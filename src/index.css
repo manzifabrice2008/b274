@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Rwanda Booking Platform Design System - Nature-inspired colors */
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 0 0% 100%;
+    --foreground: 210 11% 15%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 210 11% 15%;
+
+    /* Popover system */
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 11% 15%;
+
+    /* Primary - Deep Navy */
+    --primary: 218 54% 20%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 218 54% 30%;
+
+    /* Secondary - Warm earth */
+    --secondary: 35 25% 95%;
+    --secondary-foreground: 210 11% 15%;
+
+    /* Muted tones */
+    --muted: 210 20% 96%;
+    --muted-foreground: 210 11% 46%;
+
+    /* Accent - Warm Coral */
+    --accent: 14 78% 60%;
+    --accent-foreground: 0 0% 98%;
+    --accent-glow: 14 78% 70%;
+
+    /* Status colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 69% 45%;
+    --success-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+
+    /* Interface elements */
+    --border: 210 20% 90%;
+    --input: 210 20% 96%;
+    --ring: 218 54% 30%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary) / 0.9), hsl(var(--accent) / 0.8));
+    --gradient-card: linear-gradient(145deg, hsl(var(--background)), hsl(var(--muted)));
+
+    /* Shadows */
+    --shadow-card: 0 4px 6px -1px hsl(var(--primary) / 0.1);
+    --shadow-elevated: 0 10px 25px -5px hsl(var(--primary) / 0.2);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.4);
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base colors - Dark theme */
+    --background: 210 11% 8%;
+    --foreground: 0 0% 98%;
+
+    /* Card system */
+    --card: 210 11% 10%;
+    --card-foreground: 0 0% 98%;
+
+    /* Popover system */
+    --popover: 210 11% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary - Brighter navy for dark mode */
+    --primary: 218 54% 40%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 218 54% 50%;
+
+    /* Secondary - Dark warm earth */
+    --secondary: 210 11% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted tones */
+    --muted: 210 11% 15%;
+    --muted-foreground: 210 20% 65%;
+
+    /* Accent - Brighter coral */
+    --accent: 14 78% 70%;
+    --accent-foreground: 210 11% 8%;
+    --accent-glow: 14 78% 80%;
+
+    /* Status colors */
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 69% 55%;
+    --success-foreground: 210 11% 8%;
+    --warning: 38 92% 60%;
+    --warning-foreground: 210 11% 8%;
+
+    /* Interface elements */
+    --border: 210 11% 20%;
+    --input: 210 11% 15%;
+    --ring: 218 54% 40%;
+
+    /* Gradients for dark mode */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary) / 0.8), hsl(var(--accent) / 0.7));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(var(--muted)));
+
+    /* Shadows for dark mode */
+    --shadow-card: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --shadow-elevated: 0 10px 25px -5px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.3);
+  }
+}
+
+/* Custom utility classes for the booking platform */
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+  
+  .animate-scale {
+    animation: scale 0.3s ease-out;
+  }
+  
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .bg-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='36' cy='26' r='4'/%3E%3Ccircle cx='20' cy='50' r='2'/%3E%3Ccircle cx='12' cy='17' r='3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Keyframes for custom animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
